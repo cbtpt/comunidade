@@ -8,7 +8,7 @@ Nos encontramos no preambulo da assembléia geral constituinte, faltando apenas 
 
 Já temos [o estatuto](https://drive.google.com/file/d/11aT9E2fUN-rrIZ6JrDi3LijJrHxrgEkN/view?usp=sharing), já entendemos o processo de criação da associação por meio [do guia](https://drive.google.com/file/d/1ewoSQ0wfK2WfwDDi9Z_sKHZ0mLhvwZPn/view?usp=sharing) e já iniciamos a [inscrição de chapa](https://docs.google.com/forms/d/e/1FAIpQLSciRGcCrir8PjYO9pNxeRmP-X5dG92crAE9AnxmcxbWkzzDEA/viewform?usp=sharing&ouid=107986424146549467199) para eleição dos oficiais aos órgãos da associação, nomeadamente Direção, Mesa da Assembléia Geral e Conselho Fiscal.
 
->[!INFO]
+>[!NOTE]
 > **Inscrição de chapa para delegados de órgão social:** [Inscreva a sua chapa](https://docs.google.com/forms/d/e/1FAIpQLSciRGcCrir8PjYO9pNxeRmP-X5dG92crAE9AnxmcxbWkzzDEA/viewform?usp=sharing&ouid=107986424146549467199) para algum órgão social da associação antes da realização da assembléia geral constituinte.
 
 ## Documentos
